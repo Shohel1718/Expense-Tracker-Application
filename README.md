@@ -1,6 +1,7 @@
 # 💰 Expense Tracker App  
+<img width="1536" height="1024" alt="ChatGPT Image Sep 22, 2025, 01_20_17 PM" src="https://github.com/user-attachments/assets/9c8bb4a8-8f8a-4a3e-9539-861b645e942c" />
 
-<img src="project-preview.png" alt="Project Preview" width="800"/>  
+ 
 
 ## 📌 Problem Statement  
 Managing personal finances is a major challenge in today’s fast-paced lifestyle.  
